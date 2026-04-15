@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(sqlite3 database.db \"SELECT COUNT\\(*\\) as user_count FROM users;\")",
+      "Bash(sqlite3 database.db \"SELECT COUNT\\(*\\) as vendor_count FROM vendors;\")",
+      "Bash(sqlite3 database.db \"SELECT COUNT\\(*\\) as model_count FROM models;\")",
+      "Bash(npx tsc:*)",
+      "Bash(npm start:*)",
+      "Bash(npm install:*)",
+      "Bash(powershell Stop-Process -Id 6048 -Force:*)",
+      "Bash(findstr :3001)",
+      "Bash(curl:*)",
+      "Bash(cmd:*)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :3005)",
+      "Bash(powershell:*)",
+      "WebFetch(domain:www.volcengine.com)",
+      "Bash(npx vue-tsc:*)",
+      "Bash(sqlite3 database.db \"SELECT id, username, email, role FROM users;\")",
+      "Bash(pkill -f \"npm run dev\")",
+      "Bash(kill:*)",
+      "Bash(python -m json.tool)",
+      "Bash(taskkill:*)"
+    ]
+  }
+}
